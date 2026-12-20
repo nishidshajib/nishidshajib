@@ -11,20 +11,27 @@
 - 🇧🇩 Web designer & developer based in Bangladesh, working with clients worldwide
 - 💼 I design and build fast, SEO-ready websites for businesses and brands
 - ⚡ Specialties: WordPress, Webflow, Shopify, Wix, speed optimization, technical SEO
-- 🤖 Also building SaaS products and AI chatbots for websites
+- 🤖 Also building SaaS products: Nickta, SkinVizo, RxMate, MyAccessi and EduMate
 - 📫 Open to freelance projects: [nishidshajib.com](https://nishidshajib.com)
 
 ### 🛠️ Tech & tools
 <p>
-  <img src="https://skillicons.dev/icons?i=wordpress,php,html,css,js,ts,react,nextjs,tailwind,mysql,figma,git&perline=12" />
+  <img src="https://skillicons.dev/icons?i=wordpress,php,html,css,js,ts,react,nextjs,nodejs,nestjs,laravel,postgres,tailwind,mysql,figma,git&perline=8" />
 </p>
 
-### 🧩 Open source & products
+### 🧩 Products I'm building
+| Product | About |
+|---|---|
+| **[Nickta](https://nickta.com)** | All-in-one business platform — CRM, shared inbox, websites & funnels, email campaigns, bookings, course portals, automation and AI |
+| **SkinVizo** | Embeddable AI skin-analysis widget for aesthetic clinics and skincare brands — scan, skin report, matched treatments and booking |
+| **RxMate** | Prescription, appointment and patient-record platform for doctors in Bangladesh — Bangla prescriptions with QR verification and online booking |
+| **MyAccessi** | Web accessibility SaaS — accessibility widget, analytics dashboard and multi-tenant accounts |
+| **EduMate** | Multi-tenant education ERP for schools, colleges, madrassas & coaching centres |
+
+### 🔓 Open source
 | Project | About |
 |---|---|
 | **[wp-connection](https://github.com/nishidshajib/wp-connection)** | Connect a staging WordPress site to any AI assistant (Claude, ChatGPT, Cursor, VS Code) via the WordPress MCP Adapter |
-| **EduMate** *(in development)* | Multi-tenant education ERP for schools, colleges, madrassas & coaching centres |
-| **Media Tools** *(in development)* | Private, in-browser image tools — starting with an AI metadata remover |
 
 ### 🌐 Selected client work
 | Project | What I did |
