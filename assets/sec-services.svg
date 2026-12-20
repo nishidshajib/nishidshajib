@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" fill="none"><style>
+.s{font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif} .m{font-family:'JetBrains Mono', 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(3);opacity:0}}
+@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(560px)}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.blink{animation:blink 1.1s steps(1) infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 1.6s cubic-bezier(0,0,.2,1) infinite}
+.scan{animation:scan 7s linear infinite}
+.r1{animation:rise .6s ease-out both} .r2{animation:rise .6s .12s ease-out both}
+.r3{animation:rise .6s .24s ease-out both} .r4{animation:rise .6s .36s ease-out both}
+</style><defs></defs><text x="10" y="46" class="m" font-size="15" fill="#8B5CF6">03/</text><text x="49" y="47" class="s" font-size="30" font-weight="700" letter-spacing="-1" fill="#FAFAFA">Services</text><path d="M207 37H1140" stroke="#26262C" stroke-dasharray="2 4"/><text x="1190" y="42" text-anchor="end" class="m" font-size="14" fill="#63636E">[04]</text></svg>
