@@ -5,7 +5,7 @@
 <p>
   <a href="https://nickta.com"><img src="assets/p-nickta.svg" width="49%" alt="Nickta" /></a>
   <a href="https://skinvizo.com"><img src="assets/p-skinvizo.svg" width="49%" alt="SkinVizo" /></a>
-  <a href="https://rxmate.net"><img src="assets/p-rxmate.svg?v=2" width="49%" alt="RxMate" /></a>
+  <a href="https://rxmate.net"><img src="assets/p-rxmate-v2.svg" width="49%" alt="RxMate" /></a>
   <a href="https://myaccessi.com"><img src="assets/p-myaccessi.svg" width="49%" alt="myAccessi" /></a>
   <img src="assets/p-edumate.svg" width="49%" alt="EduMate" />
   <a href="https://github.com/nishidshajib/wp-connection"><img src="assets/p-wpconn.svg" width="49%" alt="wp-connection" /></a>
