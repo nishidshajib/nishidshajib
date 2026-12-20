@@ -27,24 +27,18 @@
 | **Media Tools** *(in development)* | Private, in-browser image tools — starting with an AI metadata remover |
 
 ### 🌐 Selected client work
-| Project | What I did | Link |
-|---|---|---|
-| **JD Performance GmbH** | Website, SEO & growth (chiptuning, Germany) | [jd-performance.de](https://jd-performance.de) |
-| **Rocky Tops Marble & Granite** | Website & traffic growth (Knoxville, TN) | [rockytopsmg.com](https://rockytopsmg.com) |
-| **Clinicas IMEBA** | Website design & development | — |
-| **Pursue Fitness** | Website design & development | — |
-| **Vegas Sports Shop** | E-commerce website | — |
+| Project | What I did |
+|---|---|
+| **JD Performance GmbH** | Website, SEO & growth (chiptuning, Germany) |
+| **Rocky Tops Marble & Granite** | Website & traffic growth (Knoxville, TN) |
+| **Clinicas IMEBA** | Website design & development |
+| **Pursue Fitness** | Website design & development |
+| **Vegas Sports Shop** | E-commerce website |
 
 ➡️ More on my [portfolio](https://nishidshajib.com)
 
 ### 🛎️ Services
 `Web Design` · `WordPress Development` · `Webflow / Shopify / Wix` · `Branding` · `Speed Optimization` · `SEO` · `Website Maintenance` · `Chatbots`
-
-### 📊 GitHub stats
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nishidshajib&show_icons=true&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishidshajib&layout=compact&hide_border=true" />
-</p>
 
 ---
 <p align="center">⭐ Have a project in mind? <a href="https://nishidshajib.com">Let's talk</a></p>
